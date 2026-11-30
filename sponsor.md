@@ -93,7 +93,7 @@ The film is made by a bilingual, cross-cultural team with direct ties to the sto
       <li>Logo or name placement on our website</li>    
       <li>Product placement opportunity</li>
       <li>Mention by name at various screening events</li>
-      <li>One 8×12 fine-art photo print</li>
+      <li>One fine-art photo print</li>
     </ul>
   </div>
   <div class="tier-card">
@@ -104,7 +104,7 @@ The film is made by a bilingual, cross-cultural team with direct ties to the sto
       <li>Logo or name placement in premiere materials (flyers/programs, brochures, etc.)</li>
       <li>Invitation to select in-person Florida screening events</li> 
       <li>Associate Producer credit</li> 
-      <li>Two 8×12 fine-art photo prints (instead of one)</li>
+      <li>Two fine-art photo prints (instead of one)</li>
     </ul>
   </div>
   <div class="tier-card">
@@ -116,7 +116,7 @@ The film is made by a bilingual, cross-cultural team with direct ties to the sto
       <li>A short, promotional video (for your business) or a personal thank-you/behind-the-scenes video (for individual supporters)</li>
       <li>An early look at the final cut of the film before anyone else.</li>
       <li>Executive Producer credit</li>
-      <li>Four 8×12 fine-art photo prints (instead of two)</li>
+      <li>Four fine-art photo prints (instead of two)</li>
     </ul>
   </div>
 </div>
@@ -124,7 +124,7 @@ The film is made by a bilingual, cross-cultural team with direct ties to the sto
 <div class="photo-perk" id="photography">
   <h3>Photography from Cuba</h3>
   <p>Every sponsorship includes work from two Cuban photographers partnering with the film: <strong>Osmara Alberteris</strong>, <em>El Pinero</em>'s Art Director, and <strong>Giskly Leyva</strong>.</p>
-  <p>Sponsors choose a high-res digital download, and from $500 up, 8×12 fine-art prints (panoramic images print at 10×20).</p>
+  <p>Sponsors choose a high-res digital download, and from $500 up, additional fine-art prints (panoramic images print at 10×20).</p>
   <a class="photo-perk-button" href="https://cubaxfilm.pixieset.com/elpinerophotos/" target="_blank" rel="noopener">Browse the collection →</a>
 </div>
 
