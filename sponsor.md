@@ -123,7 +123,7 @@ The film is made by a bilingual, cross-cultural team with direct ties to the sto
 
 <div class="photo-perk" id="photography">
   <h3>Photography from Cuba</h3>
-  <p>Every sponsorship includes work from two Cuban photographers partnering with the film: <strong>Osmara Alberteris</strong>, <em>El Pinero</em>'s Art Director, and <strong>Giskly Leyva</strong>.</p>
+  <p>Every sponsorship includes work from <strong>Osmara Alberteris</strong> (Art Director) and <strong>Giskly Leyva</strong> (1st Assistant Camera), two Cuban photographers who are also part of <em>El Pinero</em>'s crew.</p>
   <a class="photo-perk-button" href="https://cubaxfilm.pixieset.com/elpinerophotos/" target="_blank" rel="noopener">Browse the collection →</a>
 </div>
 
