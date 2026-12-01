@@ -124,7 +124,6 @@ The film is made by a bilingual, cross-cultural team with direct ties to the sto
 <div class="photo-perk" id="photography">
   <h3>Photography from Cuba</h3>
   <p>Every sponsorship includes work from two Cuban photographers partnering with the film: <strong>Osmara Alberteris</strong>, <em>El Pinero</em>'s Art Director, and <strong>Giskly Leyva</strong>.</p>
-  <p>Sponsors choose a high-res digital download, and from $500 up, additional 8×12 fine-art prints (panoramic images print at 10×20).</p>
   <a class="photo-perk-button" href="https://cubaxfilm.pixieset.com/elpinerophotos/" target="_blank" rel="noopener">Browse the collection →</a>
 </div>
 
