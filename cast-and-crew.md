@@ -241,6 +241,24 @@ Gabriel Karrera is a Havana-based cinematographer, director, and colorist with o
 
 <div class="crew-entry">
   <div class="crew-photo-wrap">
+    <img src="{{ '/assets/img/Giskly Leyva.webp' | relative_url }}" alt="Giskly Leyva García" class="crew-photo">
+  </div>
+  <div class="crew-content" markdown="1">
+
+### Giskly Leyva García
+#### _1st Assistant Camera_
+
+Giskly Leyva García is an actor, photographer, and audiovisual creator, and a member of the National Union of Writers and Artists of Cuba (UNEAC) and Cuba's Registry of Audiovisual Creators. He has worked in advertising, film, and television. His documentary work as cinematographer includes Yaima Pardo's *Pinero Pinero* and Maikel Pascual's *Huracanolito* and *Metalmorfosis*, and he served as first assistant camera on Jorge Perugorría's fiction feature *Neurótica anónima*. His visual work has earned several awards and honors.
+
+  </div>
+</div>
+
+</div>
+
+<div class="person">
+
+<div class="crew-entry">
+  <div class="crew-photo-wrap">
     <img src="{{ '/assets/img/Osmara Alberteris.webp' | relative_url }}" alt="Osmara Alberteris" class="crew-photo">
   </div>
   <div class="crew-content" markdown="1">
